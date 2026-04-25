@@ -1,0 +1,7 @@
+link di gunakan seperti ref 
+sedangkan usenavigasi di gunakan saat ada logic 
+
+
+Cara gampang mengingat
+Klik menu → Link
+Ada proses dulu → useNavigate

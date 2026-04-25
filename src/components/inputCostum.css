@@ -1,0 +1,16 @@
+.formInput{
+    display: flex;
+    flex-direction: column;
+    gap:5px;
+}
+.formInput label{
+    font-size: 1.25em;
+    font-weight: 600;
+    text-transform: capitalize;
+}
+.formInput input{
+    cursor: pointer;
+    width: 400px;
+    height: 30px;
+    padding: 0 20px;
+}
